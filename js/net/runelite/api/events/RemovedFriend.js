@@ -1,0 +1,14 @@
+import { __eq, __cmp, __hash, __eqIgnoreCase, __isEmpty, __mref, __getBytes } from '../../../../java-runtime.js';
+import { Nameable } from '../Nameable.js';
+
+export class RemovedFriend {
+  nameable;
+
+  static __clinitDone = false;
+  static __clinit() {
+    if (RemovedFriend.__clinitDone) return;
+    RemovedFriend.__clinitDone = true;
+  }
+
+}
+

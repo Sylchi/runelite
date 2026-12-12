@@ -1,0 +1,15 @@
+import { __eq, __cmp, __hash, __eqIgnoreCase, __isEmpty, __mref, __getBytes } from '../../../../../java-runtime.js';
+import { String } from '../../../../../../tools/runtime/java/lang/String.js';
+
+export class HoveredFriend {
+  friendName;
+  note;
+
+  static __clinitDone = false;
+  static __clinit() {
+    if (HoveredFriend.__clinitDone) return;
+    HoveredFriend.__clinitDone = true;
+  }
+
+}
+

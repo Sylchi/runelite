@@ -1,0 +1,4499 @@
+[
+ {
+  "module": "net/runelite/cache/AreaDumper",
+  "class": "AreaDumper",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/EnumDumperTest",
+  "class": "EnumDumperTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/FrameDumper",
+  "class": "FrameDumper",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   },
+   {
+    "name": "extract",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/FramemapDumper",
+  "class": "FramemapDumper",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   },
+   {
+    "name": "extract",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/HealthBarDumper",
+  "class": "HealthBarDumper",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/HitSplatDumper",
+  "class": "HitSplatDumper",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/InterfaceManagerTest",
+  "class": "InterfaceManagerTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/InventoryDumper",
+  "class": "InventoryDumper",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/ItemManagerTest",
+  "class": "ItemManagerTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/KitDumperTest",
+  "class": "KitDumperTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/MapDumperTest",
+  "class": "MapDumperTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "dumpJson",
+    "kind": "test"
+   },
+   {
+    "name": "dumpJson",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/MapImageDumperTest",
+  "class": "MapImageDumperTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "dumpMap",
+    "kind": "test"
+   },
+   {
+    "name": "dumpMap",
+    "kind": "ignore"
+   },
+   {
+    "name": "dumpRegions",
+    "kind": "test"
+   },
+   {
+    "name": "dumpRegions",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/ModelDumperTest",
+  "class": "ModelDumperTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/NpcManagerTest",
+  "class": "NpcManagerTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/ObjectManagerTest",
+  "class": "ObjectManagerTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/OverlayDumper",
+  "class": "OverlayDumper",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/ParamDumper",
+  "class": "ParamDumper",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/SequenceDumper",
+  "class": "SequenceDumper",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   },
+   {
+    "name": "extract",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/SoundEffectsDumperTest",
+  "class": "SoundEffectsDumperTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/SpotanimDumperTest",
+  "class": "SpotanimDumperTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/SpriteManagerTest",
+  "class": "SpriteManagerTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/StructManagerTest",
+  "class": "StructManagerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/TextureDumper",
+  "class": "TextureDumper",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/TitleDumper",
+  "class": "TitleDumper",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/TrackDumperTest",
+  "class": "TrackDumperTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "play",
+    "kind": "test"
+   },
+   {
+    "name": "play",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/UnderlayDumper",
+  "class": "UnderlayDumper",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/VarbitDumper",
+  "class": "VarbitDumper",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   },
+   {
+    "name": "extract",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/WorldMapDumperTest",
+  "class": "WorldMapDumperTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "extract",
+    "kind": "test"
+   },
+   {
+    "name": "extract",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/definitions/savers/ScriptSaverTest",
+  "class": "ScriptSaverTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testSave",
+    "kind": "test"
+   },
+   {
+    "name": "testSaveUnicode",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/fs/ContainerTest",
+  "class": "ContainerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testCompress",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/fs/StoreLoadTest",
+  "class": "StoreLoadTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testLoad",
+    "kind": "test"
+   },
+   {
+    "name": "testSave",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/fs/StoreTest",
+  "class": "StoreTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testOneFile",
+    "kind": "test"
+   },
+   {
+    "name": "testManyFiles",
+    "kind": "test"
+   },
+   {
+    "name": "testMultipleArchives",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/fs/flat/FlatStorageTest",
+  "class": "FlatStorageTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testSaveArchive",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/fs/jagex/DataFileTest",
+  "class": "DataFileTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test1",
+    "kind": "test"
+   },
+   {
+    "name": "test2",
+    "kind": "test"
+   },
+   {
+    "name": "testGZipCompression",
+    "kind": "test"
+   },
+   {
+    "name": "testBZip2Compression",
+    "kind": "test"
+   },
+   {
+    "name": "testEnc",
+    "kind": "test"
+   },
+   {
+    "name": "testEncGz",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/fs/jagex/DiskStorageTest",
+  "class": "DiskStorageTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testSaveArchive",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/fs/jagex/IndexFileTest",
+  "class": "IndexFileTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/io/OutputStreamTest",
+  "class": "OutputStreamTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testWriteBigSmart",
+    "kind": "test"
+   },
+   {
+    "name": "testWriteString",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/item/ItemSpriteFactoryTest",
+  "class": "ItemSpriteFactoryTest",
+  "classIgnore": false,
+  "methods": []
+ },
+ {
+  "module": "net/runelite/cache/models/JagexColorTest",
+  "class": "JagexColorTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testHslToRgb",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/models/ObjExporterTest",
+  "class": "ObjExporterTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "testExport",
+    "kind": "test"
+   },
+   {
+    "name": "testExport",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/script/InstructionsTest",
+  "class": "InstructionsTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testInit",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/script/Roundtrip",
+  "class": "Roundtrip",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "fullRoundtrip",
+    "kind": "test"
+   },
+   {
+    "name": "fullRoundtrip",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/script/assembler/AssemblerTest",
+  "class": "AssemblerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testAssemble",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/script/disassembler/DisassemblerTest",
+  "class": "DisassemblerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/util/BZip2Test",
+  "class": "BZip2Test",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "beforeClass",
+    "kind": "beforeClass"
+   },
+   {
+    "name": "testLibBZip2Small",
+    "kind": "test"
+   },
+   {
+    "name": "testLibBZipLarge",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/util/Djb2Test",
+  "class": "Djb2Test",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testHash",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/util/GZipTest",
+  "class": "GZipTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testCompress",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/cache/util/XteaTest",
+  "class": "XteaTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/api/DistinctIdTest",
+  "class": "DistinctIdTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testUnique",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/api/ExperienceTest",
+  "class": "ExperienceTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testGetXpForLevel",
+    "kind": "test"
+   },
+   {
+    "name": "testGetXpForHighLevel",
+    "kind": "test",
+    "expects": "IllegalArgumentException"
+   },
+   {
+    "name": "testGetXpForLowLevel",
+    "kind": "test",
+    "expects": "IllegalArgumentException"
+   },
+   {
+    "name": "testGetLevelForXp",
+    "kind": "test"
+   },
+   {
+    "name": "testGetLevelForNegativeXP",
+    "kind": "test",
+    "expects": "IllegalArgumentException"
+   },
+   {
+    "name": "testGetCombatLevel",
+    "kind": "test"
+   },
+   {
+    "name": "testNewPlayerNextCombatLevel",
+    "kind": "test"
+   },
+   {
+    "name": "testAll10NextCombatLevel",
+    "kind": "test"
+   },
+   {
+    "name": "testPlayerBmidNextCombatLevel",
+    "kind": "test"
+   },
+   {
+    "name": "testPlayerRuneliteNextCombatLevel",
+    "kind": "test"
+   },
+   {
+    "name": "testPlayerZezimaNextCombatLevel",
+    "kind": "test"
+   },
+   {
+    "name": "testPrayerLevelsNeeded",
+    "kind": "test"
+   },
+   {
+    "name": "testEvenPrayerLevelsNeededWhenNearNextCombatLevel",
+    "kind": "test"
+   },
+   {
+    "name": "testOddPrayerLevelsNeededWhenNearNextCombatLevel",
+    "kind": "test"
+   },
+   {
+    "name": "testNextMagicLevelBarelyReachesNextCombatLevel",
+    "kind": "test"
+   },
+   {
+    "name": "testRangeMagicLevelsNeeded",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/api/coords/AngleTest",
+  "class": "AngleTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "getNearestDirection",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/api/coords/WorldPointTest",
+  "class": "WorldPointTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "getGetMirrorPoint",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/api/geometry/RectangleUnionTest",
+  "class": "RectangleUnionTest",
+  "classIgnore": false,
+  "methods": []
+ },
+ {
+  "module": "net/runelite/api/model/JarvisTest",
+  "class": "JarvisTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "test2",
+    "kind": "test"
+   },
+   {
+    "name": "testCollinear",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/OkHttpTest",
+  "class": "OkHttpTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testCacheSanity",
+    "kind": "test"
+   },
+   {
+    "name": "testUserAgent",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/chat/ChatMessageManagerTest",
+  "class": "ChatMessageManagerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testMessageRecoloring",
+    "kind": "test"
+   },
+   {
+    "name": "testPublicFriendUsernameRecolouring",
+    "kind": "test"
+   },
+   {
+    "name": "testPublicIronmanFriendUsernameRecolouring",
+    "kind": "test"
+   },
+   {
+    "name": "testDefaultFriendsChatInfoColors",
+    "kind": "test"
+   },
+   {
+    "name": "testGim",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/config/ChatColorConfigTest",
+  "class": "ChatColorConfigTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testUniqueKeys",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/config/ConfigManagerTest",
+  "class": "ConfigManagerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testGetConfig",
+    "kind": "test"
+   },
+   {
+    "name": "testGetConfigDefault",
+    "kind": "test"
+   },
+   {
+    "name": "testSetConfig",
+    "kind": "test"
+   },
+   {
+    "name": "testGetConfigDescriptor",
+    "kind": "test"
+   },
+   {
+    "name": "testResetNullDefaultConfig",
+    "kind": "test"
+   },
+   {
+    "name": "testKeySplitter",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/config/KeybindTest",
+  "class": "KeybindTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testModifierOnlyKeybindReleaseWithOtherModifierKeyHeldDown",
+    "kind": "test"
+   },
+   {
+    "name": "testUnknownKey",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/config/TestConfig",
+  "class": "TestConfig",
+  "classIgnore": false,
+  "methods": []
+ },
+ {
+  "module": "net/runelite/client/game/ItemManagerTest",
+  "class": "ItemManagerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testGetWikiPrice",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/game/ItemMappingTest",
+  "class": "ItemMappingTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testCycles",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/game/ItemStatsTest",
+  "class": "ItemStatsTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testMigratedApiDoesNotThrow",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/menus/MenuManagerTest",
+  "class": "MenuManagerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testManagedMenuOrder",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/menus/TestMenuEntry",
+  "class": "TestMenuEntry",
+  "classIgnore": false,
+  "methods": []
+ },
+ {
+  "module": "net/runelite/client/plugins/PluginManagerTest",
+  "class": "PluginManagerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testLoadPlugins",
+    "kind": "test"
+   },
+   {
+    "name": "dumpGraph",
+    "kind": "test"
+   },
+   {
+    "name": "ensureNoDuplicateConfigKeyNames",
+    "kind": "test"
+   },
+   {
+    "name": "testTopologicalSort",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/agility/AgilityPluginTest",
+  "class": "AgilityPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testLevelUpMidCourse",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/attackstyles/AttackStylesPluginTest",
+  "class": "AttackStylesPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testWarning",
+    "kind": "test"
+   },
+   {
+    "name": "testHiddenWidget",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/bank/BankPluginTest",
+  "class": "BankPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testValueSearch",
+    "kind": "test"
+   },
+   {
+    "name": "testCalculate",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/banktags/BankTagsPluginTest",
+  "class": "BankTagsPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testExplicitSearch",
+    "kind": "test"
+   },
+   {
+    "name": "testFallThrough",
+    "kind": "test"
+   },
+   {
+    "name": "testNonExplicitSearch",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/bosstimer/BossTimersPluginTest",
+  "class": "BossTimersPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testTimers",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/camera/CameraPluginTest",
+  "class": "CameraPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testHasMenuEntries",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cannon/CannonPluginTest",
+  "class": "CannonPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testAmmoCountOnPlace",
+    "kind": "test"
+   },
+   {
+    "name": "testCannonInfoBox",
+    "kind": "test"
+   },
+   {
+    "name": "testThresholdNotificationShouldNotify",
+    "kind": "test"
+   },
+   {
+    "name": "testThresholdNotificationShouldNotifyOnce",
+    "kind": "test"
+   },
+   {
+    "name": "testThresholdNotificationsShouldNotNotify",
+    "kind": "test"
+   },
+   {
+    "name": "testCannonOutOfAmmo",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/chatchannel/ChatChannelPluginTest",
+  "class": "ChatChannelPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testJoinLeave",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/chatcommands/ChatCommandsPluginTest",
+  "class": "ChatCommandsPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "after",
+    "kind": "after"
+   },
+   {
+    "name": "testStartupShutdown",
+    "kind": "test"
+   },
+   {
+    "name": "testCorporealBeastKill",
+    "kind": "test"
+   },
+   {
+    "name": "testTheatreOfBlood",
+    "kind": "test"
+   },
+   {
+    "name": "testTheatreOfBloodNoPb",
+    "kind": "test"
+   },
+   {
+    "name": "testTheatreOfBloodEntryMode",
+    "kind": "test"
+   },
+   {
+    "name": "testWintertodt",
+    "kind": "test"
+   },
+   {
+    "name": "testKreearra",
+    "kind": "test"
+   },
+   {
+    "name": "testBarrows",
+    "kind": "test"
+   },
+   {
+    "name": "testHerbiboar",
+    "kind": "test"
+   },
+   {
+    "name": "testGauntlet",
+    "kind": "test"
+   },
+   {
+    "name": "testCorruptedGauntlet",
+    "kind": "test"
+   },
+   {
+    "name": "testHunllefEcho",
+    "kind": "test"
+   },
+   {
+    "name": "testKalphiteEcho",
+    "kind": "test"
+   },
+   {
+    "name": "testPersonalBest",
+    "kind": "test"
+   },
+   {
+    "name": "testPersonalBestNoTrailingPeriod",
+    "kind": "test"
+   },
+   {
+    "name": "testNewPersonalBest",
+    "kind": "test"
+   },
+   {
+    "name": "testDuelArenaWin",
+    "kind": "test"
+   },
+   {
+    "name": "testDuelArenaLoss",
+    "kind": "test"
+   },
+   {
+    "name": "testAgilityLap",
+    "kind": "test"
+   },
+   {
+    "name": "testShayzienAdvancedAgilityLap",
+    "kind": "test"
+   },
+   {
+    "name": "testShayzienBasicAgilityLap",
+    "kind": "test"
+   },
+   {
+    "name": "testZukNewPb",
+    "kind": "test"
+   },
+   {
+    "name": "testZukKill",
+    "kind": "test"
+   },
+   {
+    "name": "testGgNewPb",
+    "kind": "test"
+   },
+   {
+    "name": "testGgKill",
+    "kind": "test"
+   },
+   {
+    "name": "testGauntletPersonalBest",
+    "kind": "test"
+   },
+   {
+    "name": "testGauntletNewPersonalBest",
+    "kind": "test"
+   },
+   {
+    "name": "testCoXKill",
+    "kind": "test"
+   },
+   {
+    "name": "testCoXKillNoPb",
+    "kind": "test"
+   },
+   {
+    "name": "testCoxCmNoPb",
+    "kind": "test"
+   },
+   {
+    "name": "testPlayerSkillLookup",
+    "kind": "test"
+   },
+   {
+    "name": "testKillCountLookup",
+    "kind": "test"
+   },
+   {
+    "name": "testHsFloorNoPb",
+    "kind": "test"
+   },
+   {
+    "name": "testHsFloorPb",
+    "kind": "test"
+   },
+   {
+    "name": "testHsOverallPb_Pb",
+    "kind": "test"
+   },
+   {
+    "name": "testHsOverallPb_NoPb",
+    "kind": "test"
+   },
+   {
+    "name": "testHsOverallNoPb_NoPb",
+    "kind": "test"
+   },
+   {
+    "name": "testHsOverallNoPb_Pb",
+    "kind": "test"
+   },
+   {
+    "name": "testHsFloorKc",
+    "kind": "test"
+   },
+   {
+    "name": "testHsGhcKc",
+    "kind": "test"
+   },
+   {
+    "name": "testJadNewPbWithLeagueTask",
+    "kind": "test"
+   },
+   {
+    "name": "testJadChallengeNewPb",
+    "kind": "test"
+   },
+   {
+    "name": "testJadChallengeNoPb",
+    "kind": "test"
+   },
+   {
+    "name": "testTemporossNewPb",
+    "kind": "test"
+   },
+   {
+    "name": "testTemporossNoPb",
+    "kind": "test"
+   },
+   {
+    "name": "testNightmarePb",
+    "kind": "test"
+   },
+   {
+    "name": "testNightmareNoPb",
+    "kind": "test"
+   },
+   {
+    "name": "testPlayerPetList",
+    "kind": "test"
+   },
+   {
+    "name": "testEmptyPlayerPetList",
+    "kind": "test"
+   },
+   {
+    "name": "testUpdatePlayerPetList",
+    "kind": "test"
+   },
+   {
+    "name": "testTimeStringToSeconds",
+    "kind": "test"
+   },
+   {
+    "name": "testSecondsToTimeString",
+    "kind": "test"
+   },
+   {
+    "name": "testCounters",
+    "kind": "test"
+   },
+   {
+    "name": "testCountersNewMenu",
+    "kind": "test"
+   },
+   {
+    "name": "testGuardiansOfTheRift",
+    "kind": "test"
+   },
+   {
+    "name": "testBirdsEgg",
+    "kind": "test"
+   },
+   {
+    "name": "testBrimstoneChest",
+    "kind": "test"
+   },
+   {
+    "name": "testLarransChests",
+    "kind": "test"
+   },
+   {
+    "name": "testCrystalChest",
+    "kind": "test"
+   },
+   {
+    "name": "testHunterRumours",
+    "kind": "test"
+   },
+   {
+    "name": "testReward",
+    "kind": "test"
+   },
+   {
+    "name": "testToaKc",
+    "kind": "test"
+   },
+   {
+    "name": "testToaPbNew",
+    "kind": "test"
+   },
+   {
+    "name": "testToaPb",
+    "kind": "test"
+   },
+   {
+    "name": "testToaPbEntry",
+    "kind": "test"
+   },
+   {
+    "name": "testAgilityArena",
+    "kind": "test"
+   },
+   {
+    "name": "testTheFracturedArchive",
+    "kind": "test"
+   },
+   {
+    "name": "testTheFracturedArchiveNoPb",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/chatfilter/ChatFilterPluginTest",
+  "class": "ChatFilterPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testCensorWords",
+    "kind": "test"
+   },
+   {
+    "name": "testCensorRegex",
+    "kind": "test"
+   },
+   {
+    "name": "testBrokenRegex",
+    "kind": "test"
+   },
+   {
+    "name": "testCaseSensitivity",
+    "kind": "test"
+   },
+   {
+    "name": "testNonPrintableCharacters",
+    "kind": "test"
+   },
+   {
+    "name": "testReplayedMessage",
+    "kind": "test"
+   },
+   {
+    "name": "testFilterTags",
+    "kind": "test"
+   },
+   {
+    "name": "testFilterUnicode",
+    "kind": "test"
+   },
+   {
+    "name": "testUnicodeFiltersUnicode",
+    "kind": "test"
+   },
+   {
+    "name": "testMixedUnicodeFiltersUnicode",
+    "kind": "test"
+   },
+   {
+    "name": "testMessageFromFriendIsFiltered",
+    "kind": "test"
+   },
+   {
+    "name": "testMessageFromFriendIsNotFiltered",
+    "kind": "test"
+   },
+   {
+    "name": "testMessageFromFriendsChatIsFiltered",
+    "kind": "test"
+   },
+   {
+    "name": "testMessageFromFriendsChatIsNotFiltered",
+    "kind": "test"
+   },
+   {
+    "name": "testMessageFromSelfIsNotFiltered",
+    "kind": "test"
+   },
+   {
+    "name": "testMessageFromNonFriendNonFCIsFiltered",
+    "kind": "test"
+   },
+   {
+    "name": "testShouldFilterByName",
+    "kind": "test"
+   },
+   {
+    "name": "testCensorWordsByName",
+    "kind": "test"
+   },
+   {
+    "name": "textCensorMessageByName",
+    "kind": "test"
+   },
+   {
+    "name": "testRemoveMessageByName",
+    "kind": "test"
+   },
+   {
+    "name": "testEventRemoveByName",
+    "kind": "test"
+   },
+   {
+    "name": "testEventRemoveByText",
+    "kind": "test"
+   },
+   {
+    "name": "testEventCensorWordsByName",
+    "kind": "test"
+   },
+   {
+    "name": "testEventCensorWordsByText",
+    "kind": "test"
+   },
+   {
+    "name": "testEventCensorMessageByName",
+    "kind": "test"
+   },
+   {
+    "name": "testEventCensorMessageByText",
+    "kind": "test"
+   },
+   {
+    "name": "testDuplicateChatFiltered",
+    "kind": "test"
+   },
+   {
+    "name": "testNoDuplicate",
+    "kind": "test"
+   },
+   {
+    "name": "testDuplicateChatCount",
+    "kind": "test"
+   },
+   {
+    "name": "publicChatFilteredOnDuplicate",
+    "kind": "test"
+   },
+   {
+    "name": "testDuplicateChatFilterIgnoresFormatting",
+    "kind": "test"
+   },
+   {
+    "name": "testChatIcons",
+    "kind": "test"
+   },
+   {
+    "name": "testLtGt",
+    "kind": "test"
+   },
+   {
+    "name": "testSelfFilterChatbox",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/chatnotifications/ChatNotificationsPluginTest",
+  "class": "ChatNotificationsPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "onChatMessage",
+    "kind": "test"
+   },
+   {
+    "name": "testRegexMultiplePatternsMessage",
+    "kind": "test"
+   },
+   {
+    "name": "testRegexMultiplePatternsWithOnlyOneMatch",
+    "kind": "test"
+   },
+   {
+    "name": "testLtGt",
+    "kind": "test"
+   },
+   {
+    "name": "testMatchEntireMessage",
+    "kind": "test"
+   },
+   {
+    "name": "testFullStop",
+    "kind": "test"
+   },
+   {
+    "name": "testColor",
+    "kind": "test"
+   },
+   {
+    "name": "testPrecedingColor",
+    "kind": "test"
+   },
+   {
+    "name": "testEmoji",
+    "kind": "test"
+   },
+   {
+    "name": "testNonMatchedColors",
+    "kind": "test"
+   },
+   {
+    "name": "highlightListTest",
+    "kind": "test"
+   },
+   {
+    "name": "testStripColor",
+    "kind": "test"
+   },
+   {
+    "name": "testHighlightOwnName",
+    "kind": "test"
+   },
+   {
+    "name": "testHighlightOwnNameNbsp",
+    "kind": "test"
+   },
+   {
+    "name": "testLocalPlayerSelfMention",
+    "kind": "test"
+   },
+   {
+    "name": "testPrivateChatOutReturn",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/ClueScrollPluginTest",
+  "class": "ClueScrollPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testLocationHintArrowCleared",
+    "kind": "test"
+   },
+   {
+    "name": "testSTASHMarkerPersistence",
+    "kind": "test"
+   },
+   {
+    "name": "testThatRunepouchIsAddedToInventory",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/AnagramClueTest",
+  "class": "AnagramClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "forTextEmptyString",
+    "kind": "test"
+   },
+   {
+    "name": "uniqueIds",
+    "kind": "test"
+   },
+   {
+    "name": "countLumbridgeGravestones",
+    "kind": "test"
+   },
+   {
+    "name": "nieveSteve",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/CipherClueTest",
+  "class": "CipherClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "forTextEmptyString",
+    "kind": "test"
+   },
+   {
+    "name": "uniqueIds",
+    "kind": "test"
+   },
+   {
+    "name": "defaultNpcValue",
+    "kind": "test"
+   },
+   {
+    "name": "elunedLocation",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/ConfigKeyTest",
+  "class": "ConfigKeyTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testConfigKeyUnique",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/CoordinateClueTest",
+  "class": "CoordinateClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testDuplicateCoordinates",
+    "kind": "test"
+   },
+   {
+    "name": "uniqueIds",
+    "kind": "test"
+   },
+   {
+    "name": "testRequiresLight",
+    "kind": "test"
+   },
+   {
+    "name": "testIsleOfSoulsNpcs",
+    "kind": "test"
+   },
+   {
+    "name": "testResourceAreaCosts",
+    "kind": "test"
+   },
+   {
+    "name": "testHardwoodGroveCost",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/CrypticClueTest",
+  "class": "CrypticClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "forTextEmptyString",
+    "kind": "test"
+   },
+   {
+    "name": "uniqueIds",
+    "kind": "test"
+   },
+   {
+    "name": "forViggoraLocations",
+    "kind": "test"
+   },
+   {
+    "name": "forResourceAreaCosts",
+    "kind": "test"
+   },
+   {
+    "name": "testBurthorpeSlayerMaster",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/EmoteClueTest",
+  "class": "EmoteClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "forTextEmptyString",
+    "kind": "test"
+   },
+   {
+    "name": "uniqueIds",
+    "kind": "test"
+   },
+   {
+    "name": "itemRequirementsFullBarrowsSetNonDegraged",
+    "kind": "test"
+   },
+   {
+    "name": "itemRequirementsFullBarrowsSetDegraded",
+    "kind": "test"
+   },
+   {
+    "name": "itemRequirementsCombatBraceletAllTypes",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/FairyRingClueTest",
+  "class": "FairyRingClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "forTextEmptyString",
+    "kind": "test"
+   },
+   {
+    "name": "uniqueIds",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/FaloTheBardClueTest",
+  "class": "FaloTheBardClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "forTextEmptyString",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/HotColdClueTest",
+  "class": "HotColdClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "forTextEmptyString",
+    "kind": "test"
+   },
+   {
+    "name": "forTextBeginner",
+    "kind": "test"
+   },
+   {
+    "name": "forTextMaster",
+    "kind": "test"
+   },
+   {
+    "name": "forTextLeagueTutorWithoutItemId",
+    "kind": "test"
+   },
+   {
+    "name": "forTextLeagueTutorBeginnerItemId",
+    "kind": "test"
+   },
+   {
+    "name": "forTextLeagueTutorMasterItemId",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/MapClueTest",
+  "class": "MapClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "uniqueIds",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/MusicClueTest",
+  "class": "MusicClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "forTextEmptyString",
+    "kind": "test"
+   },
+   {
+    "name": "uniqueIds",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/SkillChallengeClueTest",
+  "class": "SkillChallengeClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "forTextEmptyString",
+    "kind": "test"
+   },
+   {
+    "name": "itemRequirementsCreateABarrowsTeleportTablet",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/ThreeStepCrypticClueTest",
+  "class": "ThreeStepCrypticClueTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "forTextEmptyString",
+    "kind": "test"
+   },
+   {
+    "name": "nonNullLocations",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/hotcold/BeginnerHotColdLocationTest",
+  "class": "BeginnerHotColdLocationTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "beginnerHotColdLocationAreaTest",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/hotcold/HotColdLocationTest",
+  "class": "HotColdLocationTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/hotcold/HotColdSolverTest",
+  "class": "HotColdSolverTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testOneStepSolution",
+    "kind": "test"
+   },
+   {
+    "name": "testIgnoreStartingTemperatureDifference",
+    "kind": "test"
+   },
+   {
+    "name": "testSameTempNoChanges",
+    "kind": "test"
+   },
+   {
+    "name": "testNoChangesAfterSolutionFound",
+    "kind": "test"
+   },
+   {
+    "name": "testNarrowToFindSolutions",
+    "kind": "test"
+   },
+   {
+    "name": "testSomewhatDistantLocations",
+    "kind": "test"
+   },
+   {
+    "name": "testZeahLocationNarrowing",
+    "kind": "test"
+   },
+   {
+    "name": "testBeginnerCowFieldNarrowing",
+    "kind": "test"
+   },
+   {
+    "name": "testBeginnerDraynorWheatFieldNarrowing",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/hotcold/HotColdTemperatureChangeTest",
+  "class": "HotColdTemperatureChangeTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testValidTemperatureChangeMessages",
+    "kind": "test"
+   },
+   {
+    "name": "testInvalidTemperatureChangeMessages",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/hotcold/HotColdTemperatureTest",
+  "class": "HotColdTemperatureTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testValidTemperatureMessages",
+    "kind": "test"
+   },
+   {
+    "name": "testInvalidTemperatureMessages",
+    "kind": "test"
+   },
+   {
+    "name": "testAmbiguousTemperatureMessages",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cluescrolls/clues/hotcold/MasterHotColdLocationTest",
+  "class": "MasterHotColdLocationTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "beginnerHotColdLocationAreaTest",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/combatlevel/CombatLevelOverlayTest",
+  "class": "CombatLevelOverlayTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testGetLevelsUntilTooltip",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/config/PluginSearchTest",
+  "class": "PluginSearchTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "setUp",
+    "kind": "before"
+   },
+   {
+    "name": "emptyQueryReturnsPluginsInAlphabeticalOrderWithPinnedItemsFirst",
+    "kind": "test"
+   },
+   {
+    "name": "searchReturnsMatchingPlugins",
+    "kind": "test"
+   },
+   {
+    "name": "searchOrdersItemsWithMatchesInTitleFirst",
+    "kind": "test"
+   },
+   {
+    "name": "searchOrdersPinnedItemsFirstIfThereAreNoExactMatches",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/cooking/CookingPluginTest",
+  "class": "CookingPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testOnChatMessage",
+    "kind": "test"
+   },
+   {
+    "name": "testOnGraphicChanged",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/discord/DiscordStateTest",
+  "class": "DiscordStateTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testStatusReset",
+    "kind": "test"
+   },
+   {
+    "name": "testStatusTimeout",
+    "kind": "test"
+   },
+   {
+    "name": "testAreaChange",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/emojis/EmojiPluginTest",
+  "class": "EmojiPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testOnChatMessage",
+    "kind": "test"
+   },
+   {
+    "name": "testGtLt",
+    "kind": "test"
+   },
+   {
+    "name": "testEmojiUpdateMessage",
+    "kind": "test"
+   },
+   {
+    "name": "testNamed",
+    "kind": "test"
+   },
+   {
+    "name": "testNamedAfterEmoji",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/entityhider/EntityHiderPluginTest",
+  "class": "EntityHiderPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testHideFriendsPositive",
+    "kind": "test"
+   },
+   {
+    "name": "testHideFriendsNegative",
+    "kind": "test"
+   },
+   {
+    "name": "testHideClansPositivie",
+    "kind": "test"
+   },
+   {
+    "name": "testHideClansNegative",
+    "kind": "test"
+   },
+   {
+    "name": "testHideAndAttacker",
+    "kind": "test"
+   },
+   {
+    "name": "testHideAndNoAttacker",
+    "kind": "test"
+   },
+   {
+    "name": "testHideAttacker",
+    "kind": "test"
+   },
+   {
+    "name": "testHidePartyMembersPositive",
+    "kind": "test"
+   },
+   {
+    "name": "testHidePartyMembersNegative",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/examine/ExaminePluginTest",
+  "class": "ExaminePluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testGetItemPrice",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/fairyring/FairyRingTest",
+  "class": "FairyRingTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testFairyRingsAlphabetized",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/fishing/FishingPluginTest",
+  "class": "FishingPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testLobster",
+    "kind": "test"
+   },
+   {
+    "name": "testAnglerfish",
+    "kind": "test"
+   },
+   {
+    "name": "testCormorant",
+    "kind": "test"
+   },
+   {
+    "name": "testKarambwanji",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/friendlist/FriendListPluginTest",
+  "class": "FriendListPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "onChatMessage",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/gpu/ShaderTest",
+  "class": "ShaderTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testShaders",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/gpu/regions/RegionsTest",
+  "class": "RegionsTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/gpu/template/TemplateTest",
+  "class": "TemplateTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testProcess",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/grandexchange/GrandExchangeOfferSlotTest",
+  "class": "GrandExchangeOfferSlotTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testUpdateOffer",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/grandexchange/GrandExchangePluginTest",
+  "class": "GrandExchangePluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "setUp",
+    "kind": "before"
+   },
+   {
+    "name": "testCancelTrade",
+    "kind": "test"
+   },
+   {
+    "name": "testHop",
+    "kind": "test"
+   },
+   {
+    "name": "testNotifyPartial",
+    "kind": "test"
+   },
+   {
+    "name": "testNotifyComplete",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/grounditems/GroundItemsPluginTest",
+  "class": "GroundItemsPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "setUp",
+    "kind": "before"
+   },
+   {
+    "name": "testNotifyHighlightedItem",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/grounditems/ItemListTest",
+  "class": "ItemListTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testLoadItems",
+    "kind": "test"
+   },
+   {
+    "name": "testLoadQuantities",
+    "kind": "test"
+   },
+   {
+    "name": "testExplosive",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/grounditems/ItemThresholdTest",
+  "class": "ItemThresholdTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   },
+   {
+    "name": "testExplosive",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/hiscore/HiscorePanelTest",
+  "class": "HiscorePanelTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testConstructor",
+    "kind": "test"
+   },
+   {
+    "name": "testFormatLevel",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/hiscore/HiscorePluginTest",
+  "class": "HiscorePluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "setUp",
+    "kind": "before"
+   },
+   {
+    "name": "testBountyHunterLookup",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/idlenotifier/IdleNotifierPluginTest",
+  "class": "IdleNotifierPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "setUp",
+    "kind": "before"
+   },
+   {
+    "name": "checkAnimationIdle",
+    "kind": "test"
+   },
+   {
+    "name": "checkAnimationReset",
+    "kind": "test"
+   },
+   {
+    "name": "checkAnimationLogout",
+    "kind": "test"
+   },
+   {
+    "name": "checkCombatIdle",
+    "kind": "test"
+   },
+   {
+    "name": "checkCombatReset",
+    "kind": "test"
+   },
+   {
+    "name": "checkCombatLogout",
+    "kind": "test"
+   },
+   {
+    "name": "checkCombatLogoutIdle",
+    "kind": "test"
+   },
+   {
+    "name": "doubleNotifyOnMouseReset",
+    "kind": "test"
+   },
+   {
+    "name": "testSendOneNotificationForAnimationAndInteract",
+    "kind": "test"
+   },
+   {
+    "name": "testSpecRegen",
+    "kind": "test"
+   },
+   {
+    "name": "testMovementIdle",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/interfacestyles/HealthbarOverrideTest",
+  "class": "HealthbarOverrideTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testResources",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/itemcharges/ItemChargePluginTest",
+  "class": "ItemChargePluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testDodgyCheck",
+    "kind": "test"
+   },
+   {
+    "name": "testDodgyProtect",
+    "kind": "test"
+   },
+   {
+    "name": "testDodgyProtect1",
+    "kind": "test"
+   },
+   {
+    "name": "testDodgyBreak",
+    "kind": "test"
+   },
+   {
+    "name": "testRofOne",
+    "kind": "test"
+   },
+   {
+    "name": "testRofTwo",
+    "kind": "test"
+   },
+   {
+    "name": "testRofFull",
+    "kind": "test"
+   },
+   {
+    "name": "testRof",
+    "kind": "test"
+   },
+   {
+    "name": "testRofBreak",
+    "kind": "test"
+   },
+   {
+    "name": "testChemistryCheck",
+    "kind": "test"
+   },
+   {
+    "name": "testChemistry1",
+    "kind": "test"
+   },
+   {
+    "name": "testChemistryUsed4",
+    "kind": "test"
+   },
+   {
+    "name": "testChemistryUsed3",
+    "kind": "test"
+   },
+   {
+    "name": "testChemistryUsed2",
+    "kind": "test"
+   },
+   {
+    "name": "testChemistryBreak",
+    "kind": "test"
+   },
+   {
+    "name": "testChemistryBreak3",
+    "kind": "test"
+   },
+   {
+    "name": "testChemistryBreak2",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleCheckFull",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleChargeOne",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleChargeEmpty",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleTeleport",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleTeleportOne",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleTeleportEmpty",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleTeleportFail",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleAddSingleCharge",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleAddSingleChargeFull",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleAddMultipleCharges",
+    "kind": "test"
+   },
+   {
+    "name": "testChronicleAddFull",
+    "kind": "test"
+   },
+   {
+    "name": "testSlaughterCheck",
+    "kind": "test"
+   },
+   {
+    "name": "testSlaughterCheck1",
+    "kind": "test"
+   },
+   {
+    "name": "testSlaughterActivate",
+    "kind": "test"
+   },
+   {
+    "name": "testSlaughterBreak",
+    "kind": "test"
+   },
+   {
+    "name": "testSlaughterRegenerate",
+    "kind": "test"
+   },
+   {
+    "name": "testExpeditiousCheck",
+    "kind": "test"
+   },
+   {
+    "name": "testExpeditiousCheck1",
+    "kind": "test"
+   },
+   {
+    "name": "testExpeditiousActivate",
+    "kind": "test"
+   },
+   {
+    "name": "testExpeditiousBreak",
+    "kind": "test"
+   },
+   {
+    "name": "testBloodEssenceActivate",
+    "kind": "test"
+   },
+   {
+    "name": "testBloodEssenceExtract",
+    "kind": "test"
+   },
+   {
+    "name": "testBloodEssenceCheck",
+    "kind": "test"
+   },
+   {
+    "name": "testBraceletOfClayCheck",
+    "kind": "test"
+   },
+   {
+    "name": "testBraceletOfClayUsed",
+    "kind": "test"
+   },
+   {
+    "name": "testBraceletOfClayBreak",
+    "kind": "test"
+   },
+   {
+    "name": "testBraceletOfClayUseTrahaearn",
+    "kind": "test"
+   },
+   {
+    "name": "testBraceletOfClayUseTrahaearn1FreeInvSlot",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/itemidentification/ItemIdentificationTest",
+  "class": "ItemIdentificationTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testInit",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/itemstats/ItemStatChangesTest",
+  "class": "ItemStatChangesTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testInit",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/itemstats/ItemStatEffectTest",
+  "class": "ItemStatEffectTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "prepare",
+    "kind": "before"
+   },
+   {
+    "name": "testRevitalisationPlus",
+    "kind": "test"
+   },
+   {
+    "name": "testSuperRestore",
+    "kind": "test"
+   },
+   {
+    "name": "testSanfewSerum",
+    "kind": "test"
+   },
+   {
+    "name": "testRockCake",
+    "kind": "test"
+   },
+   {
+    "name": "testLocatorOrb",
+    "kind": "test"
+   },
+   {
+    "name": "testAncientBrew",
+    "kind": "test"
+   },
+   {
+    "name": "testZamorakBrew",
+    "kind": "test"
+   },
+   {
+    "name": "testZamorakMix",
+    "kind": "test"
+   },
+   {
+    "name": "testAmbrosia",
+    "kind": "test"
+   },
+   {
+    "name": "testMoonlightPotion",
+    "kind": "test"
+   },
+   {
+    "name": "testMoonlightMoth",
+    "kind": "test"
+   },
+   {
+    "name": "testSunlightMoth",
+    "kind": "test"
+   },
+   {
+    "name": "testRubyHarvest",
+    "kind": "test"
+   },
+   {
+    "name": "testSapphireGlacial",
+    "kind": "test"
+   },
+   {
+    "name": "testBlackWarlock",
+    "kind": "test"
+   },
+   {
+    "name": "testSnowyKnight",
+    "kind": "test"
+   },
+   {
+    "name": "prayerRestoreVariants",
+    "kind": "test"
+   },
+   {
+    "name": "leagueCombatMasteryHealingPassives",
+    "kind": "test"
+   },
+   {
+    "name": "sunlitBracerHealingBoost",
+    "kind": "test"
+   },
+   {
+    "name": "testHaddock",
+    "kind": "test"
+   },
+   {
+    "name": "testBlightedOverload",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/itemstats/ItemStatOverlayTest",
+  "class": "ItemStatOverlayTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testUnarmedAttackSpeed",
+    "kind": "test"
+   },
+   {
+    "name": "testBuildStatBonusString",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/keyremapping/KeyRemappingListenerTest",
+  "class": "KeyRemappingListenerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "setUp",
+    "kind": "before"
+   },
+   {
+    "name": "testTypingStateChange",
+    "kind": "test"
+   },
+   {
+    "name": "testSpaceRemap",
+    "kind": "test"
+   },
+   {
+    "name": "testControlRemap",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/kourendlibrary/LibraryTest",
+  "class": "LibraryTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testVarlamoreEnvoyFindingProcess",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/loottracker/LootTrackerPluginTest",
+  "class": "LootTrackerPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "setUp",
+    "kind": "before"
+   },
+   {
+    "name": "testPickPocket",
+    "kind": "test"
+   },
+   {
+    "name": "testFirstClue",
+    "kind": "test"
+   },
+   {
+    "name": "testHerbiboarHerbSack",
+    "kind": "test"
+   },
+   {
+    "name": "testCoXRaidsLootValue",
+    "kind": "test"
+   },
+   {
+    "name": "testToBRaidsLootValue",
+    "kind": "test"
+   },
+   {
+    "name": "testBirdhouses",
+    "kind": "test"
+   },
+   {
+    "name": "testGrubbyChest",
+    "kind": "test"
+   },
+   {
+    "name": "testTemporossRewardPool",
+    "kind": "test"
+   },
+   {
+    "name": "testReopenChestInInstance",
+    "kind": "test"
+   },
+   {
+    "name": "testReopenChestOutsideOfInstance",
+    "kind": "test"
+   },
+   {
+    "name": "testOpenInstancedAreaChestAfterNonInstancedAreaChest",
+    "kind": "test"
+   },
+   {
+    "name": "testBaHighGamble",
+    "kind": "test"
+   },
+   {
+    "name": "testWintertodtRewardCart",
+    "kind": "test"
+   },
+   {
+    "name": "testZombiePirateLockerLoot",
+    "kind": "test"
+   },
+   {
+    "name": "testLargeSalvage",
+    "kind": "test"
+   },
+   {
+    "name": "testGolemCrafting",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/menuentryswapper/MenuEntrySwapperPluginTest",
+  "class": "MenuEntrySwapperPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "after",
+    "kind": "after"
+   },
+   {
+    "name": "testSlayerMaster",
+    "kind": "test"
+   },
+   {
+    "name": "testBankers",
+    "kind": "test"
+   },
+   {
+    "name": "testContains",
+    "kind": "test"
+   },
+   {
+    "name": "testTobDoor",
+    "kind": "test"
+   },
+   {
+    "name": "testShiftWithdraw",
+    "kind": "test"
+   },
+   {
+    "name": "testShiftDeposit",
+    "kind": "test"
+   },
+   {
+    "name": "testBirdhouse",
+    "kind": "test"
+   },
+   {
+    "name": "testZanarisFairyRing",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/mining/MiningAnimationTest",
+  "class": "MiningAnimationTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testInit",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/mining/MiningPluginTest",
+  "class": "MiningPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testRock",
+    "kind": "test"
+   },
+   {
+    "name": "testStar",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/motherlode/MotherlodePluginTest",
+  "class": "MotherlodePluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testOreCounter",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/npchighlight/NpcIndicatorsPluginTest",
+  "class": "NpcIndicatorsPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "setUp",
+    "kind": "before"
+   },
+   {
+    "name": "getHighlights",
+    "kind": "test"
+   },
+   {
+    "name": "testDeadNpcMenuHighlight",
+    "kind": "test"
+   },
+   {
+    "name": "testNpcMenuHighlightBoth",
+    "kind": "test"
+   },
+   {
+    "name": "testNpcMenuHighlightName",
+    "kind": "test"
+   },
+   {
+    "name": "testNpcMenuHighlightLevel",
+    "kind": "test"
+   },
+   {
+    "name": "taggedNpcChanges",
+    "kind": "test"
+   },
+   {
+    "name": "npcChangesToTagged",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/opponentinfo/OpponentInfoPluginTest",
+  "class": "OpponentInfoPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testNpcInteractions",
+    "kind": "test"
+   },
+   {
+    "name": "testOtherPlayerInteractions",
+    "kind": "test"
+   },
+   {
+    "name": "testNonLocalPlayerInteractions",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/playerindicators/PlayerIndicatorsPluginTest",
+  "class": "PlayerIndicatorsPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testDecorateTarget",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/prayer/PrayerPluginTest",
+  "class": "PrayerPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testGetEstimatedTimeRemainingOverOneHour",
+    "kind": "test"
+   },
+   {
+    "name": "testGetEstimatedTimeRemainingUnderOneHour",
+    "kind": "test"
+   },
+   {
+    "name": "testGetEstimatedTimeRemainingFormatForOrbUnderOneHour",
+    "kind": "test"
+   },
+   {
+    "name": "testGetEstimatedTimeRemainingFormatForOrbOverOneHour",
+    "kind": "test"
+   },
+   {
+    "name": "testTimeRemaining",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/puzzlesolver/PuzzleSolverTest",
+  "class": "PuzzleSolverTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testSolverMM",
+    "kind": "test"
+   },
+   {
+    "name": "testSolver",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/puzzlesolver/lightbox/LightboxSolverTest",
+  "class": "LightboxSolverTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "test",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/raids/RaidsPluginTest",
+  "class": "RaidsPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testRotationWhitelist",
+    "kind": "test"
+   },
+   {
+    "name": "testRotationWhitelistMultiple",
+    "kind": "test"
+   },
+   {
+    "name": "testRotationWhitelistBackwards",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/raids/RotationSolverTest",
+  "class": "RotationSolverTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testSolve1",
+    "kind": "test"
+   },
+   {
+    "name": "testSolve2",
+    "kind": "test"
+   },
+   {
+    "name": "testSolve3",
+    "kind": "test"
+   },
+   {
+    "name": "testSolve4",
+    "kind": "test"
+   },
+   {
+    "name": "testSolve5",
+    "kind": "test"
+   },
+   {
+    "name": "testSolve6",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/runecraft/EssencePouchOverlayTest",
+  "class": "EssencePouchOverlayTest",
+  "classIgnore": true,
+  "methods": [
+   {
+    "name": "empiricalPercentile",
+    "kind": "test"
+   },
+   {
+    "name": "empiricalPercentile",
+    "kind": "ignore"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/runenergy/RunEnergyPluginTest",
+  "class": "RunEnergyPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testChargeMessage",
+    "kind": "test"
+   },
+   {
+    "name": "testCheckMessage",
+    "kind": "test"
+   },
+   {
+    "name": "testCheck1000",
+    "kind": "test"
+   },
+   {
+    "name": "testPotionMessage",
+    "kind": "test"
+   },
+   {
+    "name": "testUncharge",
+    "kind": "test"
+   },
+   {
+    "name": "testEstimatedRuntimeRemaining",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/screenshot/ScreenshotPluginTest",
+  "class": "ScreenshotPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testClueScroll",
+    "kind": "test"
+   },
+   {
+    "name": "testBarrowsChest",
+    "kind": "test"
+   },
+   {
+    "name": "testChambersOfXericChest",
+    "kind": "test"
+   },
+   {
+    "name": "testDelveLootClaimed",
+    "kind": "test"
+   },
+   {
+    "name": "testTheatreOfBloodChest",
+    "kind": "test"
+   },
+   {
+    "name": "testTheatreOfBloodSmChest",
+    "kind": "test"
+   },
+   {
+    "name": "testTheatreOfBloodHmChest",
+    "kind": "test"
+   },
+   {
+    "name": "testNotSoValuableDrop",
+    "kind": "test"
+   },
+   {
+    "name": "testValuableDrop",
+    "kind": "test"
+   },
+   {
+    "name": "testUntradeableDrop",
+    "kind": "test"
+   },
+   {
+    "name": "testHitpointsLevel99",
+    "kind": "test"
+   },
+   {
+    "name": "testFiremakingLevel9",
+    "kind": "test"
+   },
+   {
+    "name": "testAttackLevel70",
+    "kind": "test"
+   },
+   {
+    "name": "testHunterLevel2",
+    "kind": "test"
+   },
+   {
+    "name": "testCraftingLevel96NoInterface",
+    "kind": "test"
+   },
+   {
+    "name": "testStrengthLevel99NoInterface",
+    "kind": "test"
+   },
+   {
+    "name": "testQuestParsing",
+    "kind": "test"
+   },
+   {
+    "name": "testCombatAchievementsParsing",
+    "kind": "test"
+   },
+   {
+    "name": "testBAHighGambleRewardParsing",
+    "kind": "test"
+   },
+   {
+    "name": "testLevelUpScreenshotsDisabled",
+    "kind": "test"
+   },
+   {
+    "name": "testBAHighGambleScreenshotsDisabled",
+    "kind": "test"
+   },
+   {
+    "name": "testCollectionLogPopup",
+    "kind": "test"
+   },
+   {
+    "name": "testCollectionLogChat",
+    "kind": "test"
+   },
+   {
+    "name": "testDuelWin",
+    "kind": "test"
+   },
+   {
+    "name": "testDuelLoss",
+    "kind": "test"
+   },
+   {
+    "name": "testCombatAchievementsPopup",
+    "kind": "test"
+   },
+   {
+    "name": "testCombatAchievementsChat",
+    "kind": "test"
+   },
+   {
+    "name": "testWildernessLootChest",
+    "kind": "test"
+   },
+   {
+    "name": "testDoomDeath",
+    "kind": "test"
+   },
+   {
+    "name": "testBossKillCount",
+    "kind": "test"
+   },
+   {
+    "name": "testYamaKillCount",
+    "kind": "test"
+   },
+   {
+    "name": "testEchoBossKillCount",
+    "kind": "test"
+   },
+   {
+    "name": "testEchoGauntletKillCount",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/skillcalculator/CalculatorTypeTest",
+  "class": "CalculatorTypeTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "skillActionsInOrder",
+    "kind": "test"
+   },
+   {
+    "name": "testSkillBonusesMutuallyStack",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/skillcalculator/SkillCalculatorTest",
+  "class": "SkillCalculatorTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testFormatBonusPercentage",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/skybox/SkyboxTest",
+  "class": "SkyboxTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testLoadSimple",
+    "kind": "test"
+   },
+   {
+    "name": "testLoadActual",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/slayer/SlayerPluginTest",
+  "class": "SlayerPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "after",
+    "kind": "after"
+   },
+   {
+    "name": "testSuperiorNotification",
+    "kind": "test"
+   },
+   {
+    "name": "testTaskLookup",
+    "kind": "test"
+   },
+   {
+    "name": "testTaskLookupInvalid",
+    "kind": "test"
+   },
+   {
+    "name": "infoboxNotAddedOnLogin",
+    "kind": "test"
+   },
+   {
+    "name": "npcMatching",
+    "kind": "test"
+   },
+   {
+    "name": "testDisconnect",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/smelting/SmeltingPluginTest",
+  "class": "SmeltingPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testCannonballsAmmoMould",
+    "kind": "test"
+   },
+   {
+    "name": "testCannonballsDoubleAmmoMould",
+    "kind": "test"
+   },
+   {
+    "name": "testBars",
+    "kind": "test"
+   },
+   {
+    "name": "testBarsVarrockPlatebody",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/specialcounter/SpecialCounterPluginTest",
+  "class": "SpecialCounterPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testSpecDamage",
+    "kind": "test"
+   },
+   {
+    "name": "testNotification",
+    "kind": "test"
+   },
+   {
+    "name": "testNotificationNotThreshold",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/specialcounter/SpecialWeaponTest",
+  "class": "SpecialWeaponTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "verifyMeleeWeaponHitDelay",
+    "kind": "test"
+   },
+   {
+    "name": "verifyDorgeshuunCrossbowHitDelay",
+    "kind": "test"
+   },
+   {
+    "name": "verifyAccursedSceptreHitDelay",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/timersandbuffs/ElapsedTimerTest",
+  "class": "ElapsedTimerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testGetText",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/timersandbuffs/TimersAndBuffsPluginTest",
+  "class": "TimersAndBuffsPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "removeTimersOnConfigChanged",
+    "kind": "test"
+   },
+   {
+    "name": "testDivineRanging",
+    "kind": "test"
+   },
+   {
+    "name": "testDivineBastion",
+    "kind": "test"
+   },
+   {
+    "name": "testDivineRangingAfterBastion",
+    "kind": "test"
+   },
+   {
+    "name": "testStamina",
+    "kind": "test"
+   },
+   {
+    "name": "testSireStunTimer",
+    "kind": "test"
+   },
+   {
+    "name": "testFreezeTimerOldFormat",
+    "kind": "test"
+   },
+   {
+    "name": "testFreezeTimerNewFormat",
+    "kind": "test"
+   },
+   {
+    "name": "testDeathChargeCast",
+    "kind": "test"
+   },
+   {
+    "name": "testImprovedDeathChargeCast",
+    "kind": "test"
+   },
+   {
+    "name": "testDeathChargeCooldown",
+    "kind": "test"
+   },
+   {
+    "name": "testArceuusWard",
+    "kind": "test"
+   },
+   {
+    "name": "testArceuusWardCooldown",
+    "kind": "test"
+   },
+   {
+    "name": "testCorruptionCooldown",
+    "kind": "test"
+   },
+   {
+    "name": "testShadowVeil",
+    "kind": "test"
+   },
+   {
+    "name": "testShadowVeilCooldown",
+    "kind": "test"
+   },
+   {
+    "name": "testThrall",
+    "kind": "test"
+   },
+   {
+    "name": "testThrallCooldown",
+    "kind": "test"
+   },
+   {
+    "name": "testMarkOfDarkness",
+    "kind": "test"
+   },
+   {
+    "name": "testMarkOfDarknessCooldown",
+    "kind": "test"
+   },
+   {
+    "name": "testImbuedHeartStart",
+    "kind": "test"
+   },
+   {
+    "name": "testImbuedHeartEnd",
+    "kind": "test"
+   },
+   {
+    "name": "testMartinPickpocket",
+    "kind": "test"
+   },
+   {
+    "name": "testCoXOverload",
+    "kind": "test"
+   },
+   {
+    "name": "testNMZOverload",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/timestamp/TimestampPluginTest",
+  "class": "TimestampPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testGenerateTimestamp",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/timetracking/clocks/ClockPanelTest",
+  "class": "ClockPanelTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "properColonSeparatedTimeStringShouldReturnCorrectSeconds",
+    "kind": "test"
+   },
+   {
+    "name": "properIntuitiveTimeStringShouldReturnCorrectSeconds",
+    "kind": "test"
+   },
+   {
+    "name": "incorrectTimeStringShouldThrowException",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/timetracking/farming/CompostTrackerTest",
+  "class": "CompostTrackerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "setCompostState_storesNonNullChangesToConfig",
+    "kind": "test"
+   },
+   {
+    "name": "setCompostState_storesNullChangesByClearingConfig",
+    "kind": "test"
+   },
+   {
+    "name": "getCompostState_directlyReturnsFromConfig",
+    "kind": "test"
+   },
+   {
+    "name": "determineCompostUsed_returnsAppropriateCompostValues",
+    "kind": "test"
+   },
+   {
+    "name": "onMenuOptionClicked_queuesPendingCompostForInspectActions",
+    "kind": "test"
+   },
+   {
+    "name": "onMenuOptionClicked_queuesPendingCompostForCompostActions",
+    "kind": "test"
+   },
+   {
+    "name": "onMenuOptionClicked_queuesPendingCompostForFertileSoilSpellActions",
+    "kind": "test"
+   },
+   {
+    "name": "onChatMessage_ignoresInvalidTypes",
+    "kind": "test"
+   },
+   {
+    "name": "onChatMessage_handlesInspectMessages",
+    "kind": "test"
+   },
+   {
+    "name": "onChatMessage_handlesBucketUseMessages",
+    "kind": "test"
+   },
+   {
+    "name": "onChatMessage_handlesFertileSoilMessages",
+    "kind": "test"
+   },
+   {
+    "name": "onChatMessage_volcanicAsh",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/timetracking/farming/FarmingContractManagerTest",
+  "class": "FarmingContractManagerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "cabbageContractOnionHarvestableAndCabbageHarvestable",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractOnionHarvestableAndPotatoHarvestable",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractOnionHarvestableAndEmptyPatch",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractOnionHarvestableAndCabbageGrowing",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractOnionHarvestableAndCabbageDiseased",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractOnionHarvestableAndCabbageDead",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractCabbageGrowingAndCabbageDead",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractCabbageHarvestableAndCabbageDead",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractTwoCabbagesGrowing",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractCabbageGrowingAndCabbageDiseased",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractCabbageDiseasedAndCabbageGrowing",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractCabbageDeadAndCabbageDiseased",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractCabbageHarvestableAndEmptyPatch",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractCabbageDiseasedAndEmptyPatch",
+    "kind": "test"
+   },
+   {
+    "name": "cabbageContractCabbageDeadAndEmptyPatch",
+    "kind": "test"
+   },
+   {
+    "name": "redberriesContractRedberriesHarvestable",
+    "kind": "test"
+   },
+   {
+    "name": "redberriesContractRedberriesGrown",
+    "kind": "test"
+   },
+   {
+    "name": "redberriesContractRedberriesGrowing",
+    "kind": "test"
+   },
+   {
+    "name": "redberriesContractRedberriesDiseased",
+    "kind": "test"
+   },
+   {
+    "name": "redberriesContractRedberriesDead",
+    "kind": "test"
+   },
+   {
+    "name": "redberriesContractCadavaDead",
+    "kind": "test"
+   },
+   {
+    "name": "guamContractGuamDead",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/timetracking/farming/FarmingTrackerTest",
+  "class": "FarmingTrackerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testEmptyNotification",
+    "kind": "test",
+    "expects": "IllegalStateException"
+   },
+   {
+    "name": "testHarvestableNotification",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/timetracking/farming/FarmingWorldTest",
+  "class": "FarmingWorldTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testInit",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/timetracking/farming/PatchImplementationTest",
+  "class": "PatchImplementationTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testRange",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/twitch/irc/MessageTest",
+  "class": "MessageTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testParse",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/wintertodt/WintertodtPluginTest",
+  "class": "WintertodtPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "matchStartingNotification_shouldNotify_when15SecondsOptionSelected",
+    "kind": "test"
+   },
+   {
+    "name": "matchStartingNotification_shouldNotify_when10SecondsOptionSelected",
+    "kind": "test"
+   },
+   {
+    "name": "matchStartingNotification_shouldNotify_when5SecondsOptionSelected",
+    "kind": "test"
+   },
+   {
+    "name": "matchStartingNotification_shouldNotifyOnce",
+    "kind": "test"
+   },
+   {
+    "name": "matchStartingNotification_shouldNotNotify_whenNoneOptionSelected",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/woodcutting/WoodcuttingPluginTest",
+  "class": "WoodcuttingPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testLogs",
+    "kind": "test"
+   },
+   {
+    "name": "testOakLogs",
+    "kind": "test"
+   },
+   {
+    "name": "testArcticLogs",
+    "kind": "test"
+   },
+   {
+    "name": "testMushrooms",
+    "kind": "test"
+   },
+   {
+    "name": "testBirdsNest",
+    "kind": "test"
+   },
+   {
+    "name": "testClueNestConfigSameAsSpawn",
+    "kind": "test"
+   },
+   {
+    "name": "testClueNestConfigSmallerThanSpawn",
+    "kind": "test"
+   },
+   {
+    "name": "testClueNestDisabledConfig",
+    "kind": "test"
+   },
+   {
+    "name": "testClueNestConfigLargerThanSpawn",
+    "kind": "test"
+   },
+   {
+    "name": "testClueNestPlayerDrop",
+    "kind": "test"
+   },
+   {
+    "name": "testClueNestOtherItemSpawn",
+    "kind": "test"
+   },
+   {
+    "name": "testForestrySaplingRottingLeaves",
+    "kind": "test"
+   },
+   {
+    "name": "testForestrySaplingGreenLeaves",
+    "kind": "test"
+   },
+   {
+    "name": "testForestrySaplingSplinteredBark",
+    "kind": "test"
+   },
+   {
+    "name": "testForestrySaplingDroppings",
+    "kind": "test"
+   },
+   {
+    "name": "testForestrySaplingWildMushrooms",
+    "kind": "test"
+   },
+   {
+    "name": "testAnimaInfusedBark",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/worldmap/FairyRingLocationTest",
+  "class": "FairyRingLocationTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testFairyRingsAlphabetized",
+    "kind": "test"
+   },
+   {
+    "name": "testFairyRingsInFairyRingPlugin",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/worldmap/MinigameLocationTest",
+  "class": "MinigameLocationTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testMinigameLocationsAlphabetized",
+    "kind": "test"
+   },
+   {
+    "name": "testUniqueWorldPoints",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/worldmap/TeleportLocationDataTest",
+  "class": "TeleportLocationDataTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testResources",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/xpglobes/XpGlobesPluginTest",
+  "class": "XpGlobesPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testVirtualLevelInGlobeIsNotShownByDefault",
+    "kind": "test"
+   },
+   {
+    "name": "testVirtualLevelInGlobeIsShownWhenConfigured",
+    "kind": "test"
+   },
+   {
+    "name": "testGlobeIsNotShownWhenHideMaxAndShowVirtualLevelConfigured",
+    "kind": "test"
+   },
+   {
+    "name": "testGlobeIsNotShownWhenHideMaxConfigured",
+    "kind": "test"
+   },
+   {
+    "name": "testGlobeIsShownOnXpGainBelowMaxWhenHideMaxConfigured",
+    "kind": "test"
+   },
+   {
+    "name": "testStatChangesFromBoostDoNotAffectXpGlobes",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/plugins/xptracker/XpTrackerPluginTest",
+  "class": "XpTrackerPluginTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testOfflineXp",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/rs/ClientConfigLoaderTest",
+  "class": "ClientConfigLoaderTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testFetch",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/rs/auth/CryptTest",
+  "class": "CryptTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testDataRoundtrip",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/ui/FontManagerTest",
+  "class": "FontManagerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "getRunescapeFont",
+    "kind": "test"
+   },
+   {
+    "name": "getRunescapeSmallFont",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/ui/overlay/OverlayManagerTest",
+  "class": "OverlayManagerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testEquality",
+    "kind": "test"
+   },
+   {
+    "name": "testSort",
+    "kind": "test"
+   },
+   {
+    "name": "testSortDynamic",
+    "kind": "test"
+   },
+   {
+    "name": "testTooltips",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/ui/overlay/components/TextComponentTest",
+  "class": "TextComponentTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testRender",
+    "kind": "test"
+   },
+   {
+    "name": "testRender2",
+    "kind": "test"
+   },
+   {
+    "name": "testRender3",
+    "kind": "test"
+   },
+   {
+    "name": "testRender4",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/ui/overlay/components/TooltipComponentTest",
+  "class": "TooltipComponentTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testCalculateTextWidth",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/ui/overlay/infobox/InfoBoxManagerTest",
+  "class": "InfoBoxManagerTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "testSorting",
+    "kind": "test"
+   },
+   {
+    "name": "testSamePluginAndPriority",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/util/ColorUtilTest",
+  "class": "ColorUtilTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "colorTag",
+    "kind": "test"
+   },
+   {
+    "name": "prependColorTag",
+    "kind": "test"
+   },
+   {
+    "name": "wrapWithColorTag",
+    "kind": "test"
+   },
+   {
+    "name": "toHexColor",
+    "kind": "test"
+   },
+   {
+    "name": "colorWithAlpha",
+    "kind": "test"
+   },
+   {
+    "name": "colorLerp",
+    "kind": "test"
+   },
+   {
+    "name": "colorToHexCode",
+    "kind": "test"
+   },
+   {
+    "name": "colorToAlphaHexCode",
+    "kind": "test"
+   },
+   {
+    "name": "isHex",
+    "kind": "test"
+   },
+   {
+    "name": "isAlphaHex",
+    "kind": "test"
+   },
+   {
+    "name": "fromString",
+    "kind": "test"
+   },
+   {
+    "name": "fromHex",
+    "kind": "test"
+   },
+   {
+    "name": "fromObject",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/util/FilepathTest",
+  "class": "FilepathTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "before",
+    "kind": "before"
+   },
+   {
+    "name": "pluginCannotEscape",
+    "kind": "test",
+    "expects": "IllegalArgumentException"
+   },
+   {
+    "name": "dosDevicesAreLowercase",
+    "kind": "test"
+   },
+   {
+    "name": "dotRuneliteDirsAreLowercase",
+    "kind": "test"
+   },
+   {
+    "name": "pluginCannotUseBadName",
+    "kind": "test",
+    "expects": "IllegalArgumentException"
+   },
+   {
+    "name": "pluginCannotAbsolute",
+    "kind": "test",
+    "expects": "IllegalArgumentException"
+   },
+   {
+    "name": "pluginCannotShortName",
+    "kind": "test",
+    "expects": "IllegalArgumentException"
+   },
+   {
+    "name": "testRootUnslashed",
+    "kind": "test",
+    "expects": "IllegalArgumentException"
+   },
+   {
+    "name": "testTempDirEscape",
+    "kind": "test",
+    "expects": "Exception"
+   },
+   {
+    "name": "testTempFileEscape",
+    "kind": "test",
+    "expects": "Exception"
+   },
+   {
+    "name": "joinAlternateStream",
+    "kind": "test",
+    "expects": "IllegalArgumentException"
+   },
+   {
+    "name": "joinDosDevice",
+    "kind": "test",
+    "expects": "IllegalArgumentException"
+   },
+   {
+    "name": "traversal",
+    "kind": "test"
+   },
+   {
+    "name": "testDeleteRecursive",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/util/ImageUtilTest",
+  "class": "ImageUtilTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "bufferedImageFromImage",
+    "kind": "test"
+   },
+   {
+    "name": "grayscaleOffset",
+    "kind": "test"
+   },
+   {
+    "name": "alphaOffset",
+    "kind": "test"
+   },
+   {
+    "name": "grayscaleImage",
+    "kind": "test"
+   },
+   {
+    "name": "resizeImage",
+    "kind": "test"
+   },
+   {
+    "name": "resizeCanvas",
+    "kind": "test"
+   },
+   {
+    "name": "rotateImage",
+    "kind": "test"
+   },
+   {
+    "name": "flipImage",
+    "kind": "test"
+   },
+   {
+    "name": "fillImage",
+    "kind": "test"
+   },
+   {
+    "name": "outlineImage",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/util/QuantityFormatterTest",
+  "class": "QuantityFormatterTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "setUp",
+    "kind": "before"
+   },
+   {
+    "name": "quantityToRSDecimalStackSize",
+    "kind": "test"
+   },
+   {
+    "name": "quantityToStackSize",
+    "kind": "test"
+   },
+   {
+    "name": "quantityToPreciseStackSize",
+    "kind": "test"
+   },
+   {
+    "name": "stackSizeToQuantity",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/util/TextTest",
+  "class": "TextTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "removeTags",
+    "kind": "test"
+   },
+   {
+    "name": "removeFormattingTags",
+    "kind": "test"
+   },
+   {
+    "name": "unescapeJagex",
+    "kind": "test"
+   },
+   {
+    "name": "toJagexName",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/util/WildcardMatcherTest",
+  "class": "WildcardMatcherTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testMatches",
+    "kind": "test"
+   }
+  ]
+ },
+ {
+  "module": "net/runelite/client/util/WorldUtilTest",
+  "class": "WorldUtilTest",
+  "classIgnore": false,
+  "methods": [
+   {
+    "name": "testToWorldTypes",
+    "kind": "test"
+   }
+  ]
+ }
+]
